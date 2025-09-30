@@ -1,0 +1,92 @@
+/* Scope para páginas de cuenta (Mis Citas y Mis Mascotas) */
+.account-page {
+    --brand: #4972FF;
+    --brand-dark: #4972FF;
+    --text: #333;
+    --muted: #6c757d;
+    --bg: #f8f9fa;
+  }
+  
+  /* Tipografía local (no global) */
+  .account-page h1.h3,
+  .account-page .h3 {
+    font-size: 1.4 rem;
+    font-weight: 700;
+    color: var(--brand-dark);
+    margin: 0;
+  }
+  .account-page .page-subtitle {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  
+  /* Encabezado con botón a la derecha */
+  .account-page .page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Botones consistentes */
+  .account-page .btn {
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: .375rem;
+  }
+  .account-page .btn-primary {
+    background-color: var(--brand);
+    border-color: var(--brand);
+  }
+  .account-page .btn-primary:hover {
+    background-color: var(--brand-dark);
+    border-color: var(--brand-dark);
+  }
+  .account-page .btn-outline-secondary {
+    color: var(--brand);
+    border-color: var(--brand);
+  }
+  .account-page .btn-outline-secondary:hover {
+    color: #fff;
+    background-color: var(--brand);
+    border-color: var(--brand);
+  }
+  
+  /* Botón pequeño consistente */
+  .account-page .btn-sm {
+    font-size: 0.86rem;
+    padding: .28rem .6rem;
+  }
+  
+  /* Estado vacío: evitar botón gigante/descadrado */
+  .account-page .alert {
+    padding: .75rem 1rem;
+    border-radius: .375rem;
+    font-size: .95rem;
+    align-items: center;
+  }
+  .account-page .alert .btn {
+    /* compacto para que no crezca más que el resto */
+    font-size: 0.9rem;
+    padding: .35rem .8rem;
+    margin-left: .5rem;
+  }
+  
+  /* Tablas */
+  .account-page table.table {
+    font-size: .95rem;
+  }
+  .account-page table.table th {
+    font-weight: 600;
+  }
+  
+  /* Pills/Badges */
+  .account-page .badge {
+    font-weight: 600;
+  }
+  
+  /* Utilidades locales */
+  .account-page .text-muted { color: var(--muted) !important; }
+  .account-page .w-220 { width: 220px; }
+  

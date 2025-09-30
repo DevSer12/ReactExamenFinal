@@ -1,0 +1,129 @@
+/* Estilos generales */
+.about-us-container {
+    font-family: 'NeueHaasUnica-Light', sans-serif;
+    color: #333;
+  }
+  
+  /* Sección Hero */
+  .about-us-hero {
+    position: relative;
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+  }
+  
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    padding: 0 2rem;
+  }
+  
+  .hero-content h4 {
+    font-size: 1.2rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+  }
+  
+  .hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+    font-weight: 500;
+  }
+  
+  /* Sección Manifiesto */
+  .manifesto-section {
+    padding: 5rem 0;
+    background-color: #f8f9fa;
+  }
+  
+  .manifesto-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+  }
+  
+  .manifesto-text {
+    flex: 1;
+    padding-right: 4rem;
+  }
+  
+  .manifesto-image {
+    flex: 1;
+  }
+  
+  .manifesto-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  .highlight-blue {
+    color: #4972FF;
+  }
+  
+  .manifesto-paragraph {
+    color: #75787B;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+  
+  .manifesto-paragraph strong {
+    font-weight: 600;
+    color: #333;
+  }
+  
+  /* Responsive */
+  @media (max-width: 992px) {
+    .manifesto-content {
+      flex-direction: column;
+    }
+    
+    .manifesto-text {
+      padding-right: 0;
+      margin-bottom: 3rem;
+    }
+    
+    .hero-content h1 {
+      font-size: 2.5rem;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .about-us-hero {
+      height: 60vh;
+    }
+    
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+    
+    .manifesto-section {
+      padding: 3rem 0;
+    }
+    
+    .manifesto-paragraph {
+      font-size: 1rem;
+    }
+  }

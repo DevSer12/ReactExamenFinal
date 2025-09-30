@@ -1,0 +1,10 @@
+.usermenu-toggle {
+    background: #c7d2fe;
+    border-color: transparent;
+  }
+  .usermenu-toggle:hover,
+  .usermenu-toggle:focus {
+    background: #a5b4fc;
+    border-color: transparent;
+  }
+  

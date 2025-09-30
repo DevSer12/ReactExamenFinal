@@ -1,0 +1,88 @@
+/* Contenedor principal (sin bordes, integrado al fondo) */
+.navbar-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem; /* Espacio lateral para móviles */
+}
+
+/* Barra de navegación (sin sombra fuerte ni bordes) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0; /* Espaciado vertical más fino */
+  background: transparent; /* Fondo transparente para integrarse con la web */
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Línea sutil de separación */
+}
+
+/* Logo */
+.navbar-logo img {
+  height: 45px; /* Tamaño ligeramente aumentado */
+  transition: transform 0.3s ease; /* Efecto hover opcional */
+}
+
+.navbar-logo img:hover {
+  transform: scale(1.05); /* Pequeño zoom al pasar el mouse */
+}
+
+/* Enlaces */
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #333; /* Color oscuro para contraste */
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  padding: 0.5rem 0;
+}
+
+/* Subrayado animado al pasar el mouse */
+.navbar-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #646cff; /* Color azul moderno */
+  transition: width 0.3s ease;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* Botón de inicio de sesión */
+.login-button {
+  background: transparent;
+  color: #8BB0FF;
+  border: 1.5px solid #8BB0FF; /* Borde sutil */
+  padding: 0.5rem 1.5rem;
+  border-radius: 40px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.login-button:hover {
+  background: #8BB0FF;
+  color: white;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 0;
+  }
+  .navbar-links {
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,83 @@
+/* Contenedor principal con borde */
+.oe_website_login_container {
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #ffffff; /* Borde añadido */
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Estilo del formulario */
+  .oe_login_form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Estilos para etiquetas */
+  .form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #4972FF;
+    display: block;
+  }
+  
+  /* Campos de entrada */
+  .form-control {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccd8ff;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  }
+  
+  .form-control:focus {
+    border-color: #4972FF;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(73, 114, 255, 0.25);
+  }
+  
+  /* Botón de inicio de sesión */
+  .btn-primary {
+    width: 100%;
+    background-color: #4972FF;
+    border: none;
+    padding: 0.75rem;
+    color: white;
+    font-weight: 500;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: background-color 0.15s ease-in-out;
+  }
+  
+  .btn-primary:hover {
+    background-color: #3a5bd9;
+  }
+  
+  /* Enlaces inferiores */
+  .oe_login_buttons a {
+    color: #4972FF;
+    text-decoration: none;
+    font-size: 0.875rem;
+  }
+  
+  .oe_login_buttons a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Diseño responsive */
+  @media (max-width: 576px) {
+    .oe_website_login_container {
+      margin: 1rem;
+      padding: 1.5rem;
+      border: none;
+      box-shadow: none;
+    }
+    
+    .justify-content-between {
+      flex-direction: column;
+      gap: 0.5rem !important;
+    }
+  }
